@@ -9,6 +9,10 @@ Multiclass sentiment and topic classification for Kazakhstani banking app review
 - **`service_conditions`** — fees, commissions, cashback/bonuses, credit/installment terms, and customer support.
 - **Priority rule:** If a review combines general praise with a concrete complaint (e.g., *"great app, but commissions are too high"*), the complaint category takes priority over `positive`.
 
+## Trained Weights & One-Cell Inference Demo
+- **Trained Weights (`mdistilbert_ft_weighted`):** [Download from Google Drive (`mdistilbert_ft_weighted_weights.zip`, 480 MB)](https://drive.google.com/file/d/1wWNoWtsydgDFFo7Pxo3g7j40x_oqmyxE/view?usp=sharing)
+- **One-Cell Inference Demo:** Open [`demo_inference.ipynb`](demo_inference.ipynb) and run the single cell — it automatically downloads the weights, unpacks them, and classifies Russian, Kazakh, and mixed-language banking reviews.
+
 ## Dataset & Leakage Prevention
 - **Train / Val pool:** 564 non-Kaspi reviews (`data/train.csv`: 451, `data/val.csv`: 113) split 80/20 via `StratifiedGroupKFold` grouped by `author_hash` (**0** author overlap).
 - **Held-out Test set:** 117 manually labeled Kaspi.kz reviews (`data/test.csv`), verified for **0** exact or near-duplicate overlap (`TF-IDF cosine > 0.85`) against train/val.
@@ -58,6 +62,7 @@ All checkpoints and the final model were selected strictly on `val_macro_f1` bef
 - `predictions/` — per-run test predictions
 - `train_colab.ipynb` — reproducible Google Colab (T4 GPU) training notebook
 - `requirements.txt` — Python dependencies
+- `demo_inference.ipynb` — one-cell inference demo loading the trained Google Drive weights
 
 ## How to Reproduce
 ```bash
