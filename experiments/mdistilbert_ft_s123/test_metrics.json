@@ -1,0 +1,20 @@
+{
+  "overall": {
+    "accuracy": 0.6239316239316239,
+    "macro_f1": 0.5556176201337492,
+    "weighted_f1": 0.6013853397365944,
+    "per_class_f1": {
+      "positive": 0.7777777777777778,
+      "app_bug": 0.7792207792207793,
+      "transactions": 0.25806451612903225,
+      "service_conditions": 0.4074074074074074
+    }
+  },
+  "by_lang": {
+    "test_f1_ru": 0.5308,
+    "test_acc_ru": 0.5965,
+    "test_f1_kz": 0.5772,
+    "test_acc_kz": 0.6522,
+    "test_acc_mixed_n14": 0.6429
+  }
+}

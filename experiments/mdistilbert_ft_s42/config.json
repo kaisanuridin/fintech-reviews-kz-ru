@@ -1,0 +1,14 @@
+{
+  "run_name": "mdistilbert_ft_s42",
+  "model_name": "distilbert-base-multilingual-cased",
+  "max_len": 160,
+  "batch_size": 16,
+  "epochs": 6,
+  "lr": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "use_class_weights": false,
+  "freeze_encoder": false,
+  "seed": 42,
+  "model_type": "transformer"
+}

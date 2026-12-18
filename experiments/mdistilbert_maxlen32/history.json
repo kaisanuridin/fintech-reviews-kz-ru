@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.3266299747574883,
+    "accuracy": 0.415929203539823,
+    "macro_f1": 0.146875,
+    "weighted_f1": 0.244358407079646,
+    "per_class_f1": {
+      "positive": 0.0,
+      "app_bug": 0.5875,
+      "transactions": 0.0,
+      "service_conditions": 0.0
+    },
+    "loss": 1.2535175749685912
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.1280206891226927,
+    "accuracy": 0.5929203539823009,
+    "macro_f1": 0.351056338028169,
+    "weighted_f1": 0.48434500810170755,
+    "per_class_f1": {
+      "positive": 0.704225352112676,
+      "app_bug": 0.7,
+      "transactions": 0.0,
+      "service_conditions": 0.0
+    },
+    "loss": 1.0220356409528615
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.8121788396010642,
+    "accuracy": 0.6637168141592921,
+    "macro_f1": 0.5611436493789436,
+    "weighted_f1": 0.6446831168330389,
+    "per_class_f1": {
+      "positive": 0.7037037037037037,
+      "app_bug": 0.8181818181818182,
+      "transactions": 0.42857142857142855,
+      "service_conditions": 0.29411764705882354
+    },
+    "loss": 0.8781300635464424
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.5658610965354479,
+    "accuracy": 0.7168141592920354,
+    "macro_f1": 0.6067078083207116,
+    "weighted_f1": 0.6842714807316579,
+    "per_class_f1": {
+      "positive": 0.8064516129032258,
+      "app_bug": 0.8181818181818182,
+      "transactions": 0.5714285714285714,
+      "service_conditions": 0.23076923076923078
+    },
+    "loss": 0.7960943669344471
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.39562478727617706,
+    "accuracy": 0.7079646017699115,
+    "macro_f1": 0.6258192524321556,
+    "weighted_f1": 0.6914313808119118,
+    "per_class_f1": {
+      "positive": 0.8064516129032258,
+      "app_bug": 0.8,
+      "transactions": 0.6111111111111112,
+      "service_conditions": 0.2857142857142857
+    },
+    "loss": 0.8123196458394548
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.3195142785620002,
+    "accuracy": 0.6814159292035398,
+    "macro_f1": 0.568814503136537,
+    "weighted_f1": 0.6516581902062628,
+    "per_class_f1": {
+      "positive": 0.7796610169491526,
+      "app_bug": 0.7962962962962963,
+      "transactions": 0.5454545454545454,
+      "service_conditions": 0.15384615384615385
+    },
+    "loss": 0.8228467017148449
+  }
+]
