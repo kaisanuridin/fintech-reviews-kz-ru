@@ -1,0 +1,8 @@
+data/raw_test_backup.csv
+data/raw_scraped_gplay.csv
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+__pycache__/
+.ipynb_checkpoints/
