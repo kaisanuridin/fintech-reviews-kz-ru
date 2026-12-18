@@ -6,3 +6,12 @@ data/raw_scraped_gplay.csv
 checkpoints/
 __pycache__/
 .ipynb_checkpoints/
+
+data/train_pool.csv
+data/batch_*.txt
+data/labels_raw.csv
+
+experiments/*/best_model/
+*.pt
+*.bin
+*.safetensors
